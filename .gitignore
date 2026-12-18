@@ -22,6 +22,7 @@ Translation_Toolkit/__pycache__/
 Translation_Toolkit/Inspector/bin/
 Translation_Toolkit/Inspector/obj/
 Translation_Toolkit/verify_*.png
+Translation_Toolkit/export_untranslated_assets.py
 *.pyc
 
 # Исходники перевода: Excel, незавершённые редакторы, субтитры и непереведённые изображения
@@ -41,6 +42,8 @@ Translation_Work/07_Окна_механик_DLC_PNG/
 Translation_Work/08_Обучающие_карточки_Ракета_PNG/
 Translation_Work/09_Остальные_картинки_PNG/
 Translation_Work/10_Концовки_DLC2_PNG/
+Translation_Work/12_Интерфейс_Atlas_PNG/
+Translation_Work/13_Спрайты_Титры_Музыка_PNG/
 
 # Временные файлы
 ~$*
