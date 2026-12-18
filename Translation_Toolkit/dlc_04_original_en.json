@@ -1,0 +1,940 @@
+{
+  "280": {
+    "cn": "勇者大人【对话暂停，0.4】，我有件事想拜托您^【对话暂停，0.5】您现在方便吗？",
+    "en": "Brave hero! 【对话暂停，0.4】I have a favor I'd like to ask of you. ^【对话暂停，0.5】Do you mind?",
+    "opts": {}
+  },
+  "281": {
+    "cn": "呼……【对话暂停，0.4】呼……",
+    "en": "Haah... 【对话暂停，0.4】Haah...",
+    "opts": {}
+  },
+  "282": {
+    "cn": "呼……【对话暂停，0.4】咱不吃……^【对话暂停，0.5】胡萝卜……",
+    "en": "Nnngh... 【对话暂停，0.4】No...^【对话暂停，0.5】I don't wanna eat carrot...",
+    "opts": {}
+  },
+  "283": {
+    "cn": "冰……",
+    "en": "Ice...",
+    "opts": {}
+  },
+  "284": {
+    "cn": "冰……【对话暂停，0.7】勇……",
+    "en": "Hero... 【对话暂停，0.7】Ice...",
+    "opts": {}
+  },
+  "285": {
+    "cn": "唔……？",
+    "en": "Heh...?",
+    "opts": {}
+  },
+  "286": {
+    "cn": "什么……^【对话暂停，0.5】谁在说话？",
+    "en": "What...?^【对话暂停，0.5】Who's talking?",
+    "opts": {}
+  },
+  "287": {
+    "cn": "冰之勇者！！",
+    "en": "HERO OF ICE!!",
+    "opts": {}
+  },
+  "288": {
+    "cn": "——呜哇哇哇哇！！！",
+    "en": "EEEEEEEEEK!!!",
+    "opts": {}
+  },
+  "289": {
+    "cn": "所以……^【对话暂停，0.5】你们就不能走门口进来么",
+    "en": "Like...^【对话暂停，0.5】you guys know the front door is a thing【对话暂停，0.4】, right?",
+    "opts": {}
+  },
+  "290": {
+    "cn": "对不起……^【对话暂停，0.5】我们没想到会吓着您",
+    "en": "Sorry...^【对话暂停，0.5】We didn't mean to scare you.",
+    "opts": {}
+  },
+  "291": {
+    "cn": "我们刚看到窗户里是您^【对话暂停，0.5】太激动了就……",
+    "en": "We saw you from the window and...^【对话暂停，0.5】in the heat of the moment...",
+    "opts": {}
+  },
+  "292": {
+    "cn": "唉【对话暂停，0.4】，算了^【对话暂停，0.5】反正咱做的也不是什么好梦",
+    "en": "Meh, 【对话暂停，0.4】whatever.^【对话暂停，0.5】It's not like I wanted to continue that dream.",
+    "opts": {}
+  },
+  "293": {
+    "cn": "话说回来【对话暂停，0.4】，如果咱没记错的话^【对话暂停，0.5】你们俩不是在竹林里吵架的兔子吗？",
+    "en": "Speaking of, 【对话暂停，0.4】if I'm remembering correctly,^【对话暂停，0.5】aren't you the two rabbits that were fighting in the bamboo forest?",
+    "opts": {}
+  },
+  "294": {
+    "cn": "怎么来兔子列车了^【对话暂停，0.5】找咱有什么事情吗？",
+    "en": "What are you doing on the Bunny Train?^【对话暂停，0.5】Do you need me for anything?",
+    "opts": {}
+  },
+  "295": {
+    "cn": "呜呜……^【对话暂停，0.5】整片竹林现在乱作一团了",
+    "en": "It's horrible...^【对话暂停，0.5】the entire bamboo forest is in chaos.",
+    "opts": {}
+  },
+  "296": {
+    "cn": "冰之勇者【对话暂停，0.4】，求求您^【对话暂停，0.5】救救我们的竹林吧！",
+    "en": "Please, 【对话暂停，0.4】Hero of Ice,^【对话暂停，0.5】you have to save our forest!",
+    "opts": {}
+  },
+  "297": {
+    "cn": "发【对话暂停，0.4】、发生什么事了？",
+    "en": "Huh?! ^【对话暂停，0.5】Wh-【对话暂停，0.4】what happened?",
+    "opts": {}
+  },
+  "298": {
+    "cn": "兔子帮突然开始大举进攻永远亭^【对话暂停，0.5】两波兔子大打出手了！",
+    "en": "The Rabbit Gang suddenly launched an all-out attack on Eientei!^【对话暂停，0.5】Rabbits from both sides at each other's throats!",
+    "opts": {}
+  },
+  "299": {
+    "cn": "竹林各处都在爆发冲突^【对话暂停，0.5】已经停不下来了！",
+    "en": "Fights are breaking out in every corner of the bamboo forest!^【对话暂停，0.5】There's no stopping them anymore!",
+    "opts": {}
+  },
+  "300": {
+    "cn": "冰之勇者【对话暂停，0.4】，拜托您……^【对话暂停，0.5】阻止公主大人和不死火凤吧！",
+    "en": "Please, 【对话暂停，0.4】Hero of Ice...^【对话暂停，0.5】stop the Princess and the Phoenix!",
+    "opts": {}
+  },
+  "301": {
+    "cn": "只要她们愿意结束这场冲突^【对话暂停，0.5】大家应该就能跟着冷静下来！",
+    "en": "If they're both willing to end this conflict,^【对话暂停，0.5】everyone else should calm down as well!",
+    "opts": {}
+  },
+  "302": {
+    "cn": "你【对话暂停，0.4】、你说什么？！",
+    "en": "Wh-【对话暂停，0.4】what did you say?!",
+    "opts": {}
+  },
+  "303": {
+    "cn": "咱【对话暂停，0.4】、咱上次去竹林的时候^【对话暂停，0.5】因为每个人的说法都不同",
+    "en": "L-【对话暂停，0.4】last time I went to the bamboo forest,^【对话暂停，0.5】everyone was saying this and that...",
+    "opts": {}
+  },
+  "304": {
+    "cn": "搞得咱不知道该帮谁【对话暂停，0.4】，所以就没行动【对话暂停，0.4】…【对话暂停，0.4】…^【对话暂停，0.5】【显示气泡表情，琪露诺，1，啊】结果竹林的形势变得这么危险了？！",
+    "en": "And like, I had no idea who to help, 【对话暂停，0.4】so I decided not to do anything【对话暂停，0.3】.【对话暂停，0.3】.【对话暂停，0.3】.^【对话暂停，0.6】【显示气泡表情，琪露诺，1，啊】 Why's the bamboo forest suddenly on the verge of destruction?!",
+    "opts": {}
+  },
+  "305": {
+    "cn": "你们是希望咱去阻止她们的冲突吧^【对话暂停，0.5】有试过劝劝她们吗？",
+    "en": "You're asking me to stop the two of them from fighting【对话暂停，0.4】, right? ^【对话暂停，0.5】Have you tried talking to them?",
+    "opts": {}
+  },
+  "306": {
+    "cn": "唉【对话暂停，0.4】，您这就有所不知了……",
+    "en": "Oh, 【对话暂停，0.4】this might be new information to you...",
+    "opts": {}
+  },
+  "307": {
+    "cn": "公主大人和那个不死火凤^【对话暂停，0.5】似乎早在一千年前就互相认识",
+    "en": "The Princess and the Phoenix have seemingly known each other ever since a thousand years ago.",
+    "opts": {}
+  },
+  "308": {
+    "cn": "因为一些未知的原因^【对话暂停，0.5】不死火凤似乎非常仇视公主大人",
+    "en": "Due to reasons unknown,^【对话暂停，0.5】the Phoenix seems to harbor an extreme resentment for the Princess.",
+    "opts": {}
+  },
+  "309": {
+    "cn": "为此【对话暂停，0.4】，她曾与公主大人互相厮杀^【对话暂停，0.5】时间跨度长达数百年之久",
+    "en": "For that reason, ^【对话暂停，0.5】there was a time when they both killed each other for hundreds of years.",
+    "opts": {}
+  },
+  "310": {
+    "cn": "数百年？！^【对话暂停，0.5】她们俩是有什么深仇大恨吗？！",
+    "en": "Hundreds?! ^【对话暂停，0.5】What the heck kinda grudge is that?!",
+    "opts": {}
+  },
+  "311": {
+    "cn": "大姐头和那个月之公主都是『蓬莱人』^【对话暂停，0.5】不老不死【对话暂停，0.4】，拥有无限的时间",
+    "en": "The boss and the Lunarian Princess are both Hourai maidens, 【对话暂停，0.4】possessing bodies that neither age nor die.^【对话暂停，0.5】They have endless time.",
+    "opts": {}
+  },
+  "312": {
+    "cn": "因此【对话暂停，0.4】，哪怕过去了数百年^【对话暂停，0.5】双方谁也没法彻底打败谁",
+    "en": "Thus, 【对话暂停，0.4】even after hundreds of years,^【对话暂停，0.5】neither can completely defeat the other.",
+    "opts": {}
+  },
+  "313": {
+    "cn": "后来【对话暂停，0.4】，也不知道是不是时间冲淡了一切^【对话暂停，0.5】大姐头似乎放下了仇恨",
+    "en": "Then, 【对话暂停，0.4】maybe because everything faded away with time, 【对话暂停，0.4】the boss seemed to give up on her revenge.",
+    "opts": {}
+  },
+  "314": {
+    "cn": "她选择留在竹林【对话暂停，0.4】，与月之公主合作^【对话暂停，0.5】默默担起了保护竹林的职责",
+    "en": "She decided to stay in the bamboo forest 【对话暂停，0.4】and work together with the Lunarian Princess,^【对话暂停，0.5】silently becoming the protector of the forest.",
+    "opts": {}
+  },
+  "315": {
+    "cn": "那之后【对话暂停，0.4】，因为性格不合^【对话暂停，0.5】两人依旧时常爆发争斗",
+    "en": "After that,^【对话暂停，0.4】because of their dissimilar personalities, 【对话暂停，0.5】the two of them often fought with each other.",
+    "opts": {}
+  },
+  "316": {
+    "cn": "尽管这比互相厮杀要好上不少^【对话暂停，0.5】但也不是我们兔子有能力插手的事情……",
+    "en": "It's a million times better than killing each other,^【对话暂停，0.5】but it's not like we have the strength to get between the two of them...",
+    "opts": {}
+  },
+  "317": {
+    "cn": "行吧【对话暂停，0.4】，咱这下清楚了……",
+    "en": "Okay, 【对话暂停，0.4】I think I finally have the full picture now.",
+    "opts": {}
+  },
+  "318": {
+    "cn": "冰之勇者【对话暂停，0.4】，我曾亲眼见您和大姐头打架^【对话暂停，0.5】您的实力丝毫不亚于她",
+    "en": "Hero of Ice, 【对话暂停，0.4】I witnessed your fight against the boss.【对话暂停，0.4】You're every bit as strong as her.",
+    "opts": {}
+  },
+  "319": {
+    "cn": "如果是您的话^【对话暂停，0.5】一定有机会能阻止她们！",
+    "en": "If it were you,^【对话暂停，0.5】I'm sure you'll be able to stop them!",
+    "opts": {}
+  },
+  "320": {
+    "cn": "我【对话暂停，0.4】、我也见过您和公主大人的战斗^【对话暂停，0.5】如果是您这样的强者【对话暂停，0.4】，肯定能行的！",
+    "en": "I... 【对话暂停，0.4】I also saw your fight with the princess.^【对话暂停，0.5】With someone as strong as you, 【对话暂停，0.4】I'm sure it'll work out!",
+    "opts": {}
+  },
+  "321": {
+    "cn": "呜呜【对话暂停，0.4】，拜托您了！^【对话暂停，0.5】帮帮我们【对话暂停，0.4】，救救竹林吧！",
+    "en": "I'm begging you!^【对话暂停，0.5】Please lend us your aid! 【对话暂停，0.4】Save our bamboo forest!",
+    "opts": {}
+  },
+  "322": {
+    "cn": "…【对话暂停，0.4】…【对话暂停，0.6】【显示气泡表情，琪露诺，1，微笑】哼哼【对话暂停，0.4】，既然你们话都说到这份上了^【对话暂停，0.5】咱还有不帮的理由么？",
+    "en": ".【对话暂停，0.3】.【对话暂停，0.3】.【对话暂停，0.6】【显示气泡表情，琪露诺，1，微笑】Alright, 【对话暂停，0.4】since you guys went out of your way to ask me, 【对话暂停，0.4】I have no reason to refuse.",
+    "opts": {}
+  },
+  "323": {
+    "cn": "放心吧【对话暂停，0.4】，这件事就交给咱^【对话暂停，0.5】最强的冰之勇者琪露诺吧！",
+    "en": "Don't worry【对话暂停，0.4】, you can leave this to me, 【对话暂停，0.4】Cirno!^【对话暂停，0.5】The strongest Hero of Ice!",
+    "opts": {}
+  },
+  "324": {
+    "cn": "太好了！！",
+    "en": "Great!!",
+    "opts": {}
+  },
+  "325": {
+    "cn": "谢谢您！！",
+    "en": "Thank you!!",
+    "opts": {}
+  },
+  "326": {
+    "cn": "不过【对话暂停，0.4】，这里离竹林挺远的^【对话暂停，0.5】不知道要多久才能赶回去……",
+    "en": "Still,【对话暂停，0.4】the bamboo forest is pretty far.^【对话暂停，0.5】Who knows how long it'll take to get there...",
+    "opts": {}
+  },
+  "327": {
+    "cn": "无需担心！",
+    "en": "Don't worry!",
+    "opts": {}
+  },
+  "328": {
+    "cn": "我对兔子列车的速度一向很有信心^【对话暂停，0.5】现在出发的话根本要不了多长时间",
+    "en": "I'm pretty confident in the Bunny Train's speed.^【对话暂停，0.5】If we set off now【对话暂停，0.4】, we'll make it with time to spare.",
+    "opts": {}
+  },
+  "329": {
+    "cn": "列车长！",
+    "en": "Conductor!",
+    "opts": {}
+  },
+  "330": {
+    "cn": "抱歉【对话暂停，0.4】，我刚才听到了你们的对话",
+    "en": "Sorry, 【对话暂停，0.4】I overheard what you guys were talking about.",
+    "opts": {}
+  },
+  "331": {
+    "cn": "放心吧【对话暂停，0.4】，既然勇者大人愿意出手^【对话暂停，0.5】兔子列车一定会全力帮助你们的！",
+    "en": "Rest assured. 【对话暂停，0.4】Since the brave hero is chipping in,^【对话暂停，0.5】the Bunny Train will be right along with you!",
+    "opts": {}
+  },
+  "332": {
+    "cn": "太好了……^【对话暂停，0.5】我们终于看到希望了！",
+    "en": "That's great...^【对话暂停，0.5】we might still have hope after all!",
+    "opts": {}
+  },
+  "333": {
+    "cn": "勇者大人【对话暂停，0.4】，在列车正式出发前^【对话暂停，0.5】您可以向兔子们打听更多竹林的信息",
+    "en": "Brave hero, 【对话暂停，0.4】before we officially set out,^【对话暂停，0.5】feel free to ask the rabbits for more information.",
+    "opts": {}
+  },
+  "334": {
+    "cn": "当您准备就绪后^【对话暂停，0.5】请跟我说一声吧！",
+    "en": "When all your preparations are in order,^【对话暂停，0.5】just give me a call!",
+    "opts": {}
+  },
+  "336": {
+    "cn": "咱有件事想问你……",
+    "en": "I have a question for you...",
+    "opts": {
+      "A": {
+        "cn": "竹林的情况",
+        "en": "710201"
+      },
+      "B": {
+        "cn": "关于月之公主",
+        "en": "710301"
+      },
+      "C": {
+        "cn": "没事了",
+        "en": ""
+      }
+    }
+  },
+  "337": {
+    "cn": "现在竹林里是什么情况？",
+    "en": "How's the bamboo forest doing right now?",
+    "opts": {}
+  },
+  "338": {
+    "cn": "唉【对话暂停，0.4】，已经乱成一团糟了……",
+    "en": "Sigh, 【对话暂停，0.4】everything's a mess...",
+    "opts": {}
+  },
+  "339": {
+    "cn": "兔子帮在那个不死火凤的带领下^【对话暂停，0.5】在竹林各处突然向我们发动攻击",
+    "en": "The Rabbit Gang【对话暂停，0.4】, under the leadership of the Immortal Phoenix,^【对话暂停，0.5】launched a series of surprise attacks on us throughout the bamboo forest.",
+    "opts": {}
+  },
+  "340": {
+    "cn": "大家反应不及^【对话暂停，0.5】很多兔子都被抓走了",
+    "en": "We couldn't react in time,^【对话暂停，0.5】so many rabbits ended up captured.",
+    "opts": {}
+  },
+  "341": {
+    "cn": "永远亭已经被兔子帮团团包围^【对话暂停，0.5】局势非常糟糕……",
+    "en": "Eientei has been completely surrounded by the Rabbit Gang.^【对话暂停，0.5】Things are not looking well...",
+    "opts": {}
+  },
+  "342": {
+    "cn": "公主大人为了确保我们安全^【对话暂停，0.5】让永远亭的兔子都从密道撤离了",
+    "en": "To make sure of our safety,^【对话暂停，0.5】the princess let all the rabbits in Eientei escape through a hidden tunnel.",
+    "opts": {}
+  },
+  "343": {
+    "cn": "永远亭中可能只剩下她一人^【对话暂停，0.5】不知道防卫结界还能撑多久……",
+    "en": "She could be the only one left in Eientei.^【对话暂停，0.5】I'm not sure how much longer the barrier can last...",
+    "opts": {}
+  },
+  "344": {
+    "cn": "防卫结界……^【对话暂停，0.5】那怪东西没这么容易被攻破吧",
+    "en": "The barrier...^【对话暂停，0.5】I doubt that weird thingy would be destroyed that easily.",
+    "opts": {}
+  },
+  "345": {
+    "cn": "话说【对话暂停，0.4】，月之公主究竟是怎样的人？",
+    "en": "By the way, 【对话暂停，0.4】what kind of person is the Lunarian Princess?",
+    "opts": {}
+  },
+  "346": {
+    "cn": "公主大人绝对是史上最了不起的统治者！",
+    "en": "The princess is the greatest ruler in all of history!",
+    "opts": {}
+  },
+  "347": {
+    "cn": "不仅美丽动人【对话暂停，0.4】，仪态端庄^【对话暂停，0.5】同时知书达理【对话暂停，0.4】，博古通今",
+    "en": "Not only is she beautiful, 【对话暂停，0.4】refined,^【对话暂停，0.5】knowledgeable 【对话暂停，0.4】and erudite.",
+    "opts": {}
+  },
+  "348": {
+    "cn": "在她的统治下【对话暂停，0.4】，大家得享长久的和平^【对话暂停，0.5】这都得益于公主大人的智慧！",
+    "en": "Under her rule, 【对话暂停，0.4】everyone got to enjoy everlasting peace.^【对话暂停，0.5】It's all thanks to the wisdom of the princess!",
+    "opts": {}
+  },
+  "349": {
+    "cn": "相对的【对话暂停，0.4】，那个不死火凤过于莽撞^【对话暂停，0.5】经常情绪用事【对话暂停，0.4】，给大家招来各种麻烦",
+    "en": "Comparatively, 【对话暂停，0.4】the Immortal Phoenix is way too reckless.^【对话暂停，0.5】She often acts based on her emotions, 【对话暂停，0.4】which usually brings about lots of trouble.",
+    "opts": {}
+  },
+  "350": {
+    "cn": "若不是因为她【对话暂停，0.4】，竹林环境也不会被破坏^【对话暂停，0.5】兔子们更不会陷入如此混乱不堪的局面",
+    "en": "If it weren't for her, 【对话暂停，0.4】the bamboo forest's environment wouldn't have been destroyed.^【对话暂停，0.5】The rabbits wouldn't be in this unsalvageable situation【对话暂停，0.4】, either.",
+    "opts": {}
+  },
+  "351": {
+    "cn": "喂【对话暂停，0.4】，不带你这样拉踩我们大姐头啊！",
+    "en": "Hey! 【对话暂停，0.4】Don't go badmouthing our boss like that!",
+    "opts": {}
+  },
+  "352": {
+    "cn": "啊哈哈……^【对话暂停，0.5】咱大概了解了",
+    "en": "Ahaha...^【对话暂停，0.5】I think I get it.",
+    "opts": {}
+  },
+  "354": {
+    "cn": "咱有件事想问你……",
+    "en": "I have a question for you...",
+    "opts": {
+      "A": {
+        "cn": "怎么找到咱的？",
+        "en": "720201"
+      },
+      "B": {
+        "cn": "关于不死火凤",
+        "en": "720301"
+      },
+      "C": {
+        "cn": "没事了",
+        "en": ""
+      }
+    }
+  },
+  "355": {
+    "cn": "你们是怎么找到咱的？",
+    "en": "How did you find me?",
+    "opts": {}
+  },
+  "356": {
+    "cn": "怎么说呢……^【对话暂停，0.5】其实是个巧合",
+    "en": "Well【对话暂停，0.4】, uh...^【对话暂停，0.5】It's actually quite simple.",
+    "opts": {}
+  },
+  "357": {
+    "cn": "我曾经在兔子帮中^【对话暂停，0.5】认识一个会唱歌的兔子",
+    "en": "There was a rabbit I used to know in the Rabbit Gang. 【对话暂停，0.4】He always loved to sing.",
+    "opts": {}
+  },
+  "358": {
+    "cn": "它跟大姐头的喜好一样^【对话暂停，0.5】非常热爱摇滚和重金属",
+    "en": "He had the same interests as our boss.^【对话暂停，0.5】They were both super into rock and heavy metal.",
+    "opts": {}
+  },
+  "359": {
+    "cn": "为了追求更广阔的舞台【对话暂停，0.4】，在大姐头鼓励下^【对话暂停，0.5】它最终来到竹林外闯荡",
+    "en": "So that he may have a bigger stage, and with encouragement from the boss,^【对话暂停，0.5】he eventually decided to leave the bamboo forest for greener pastures.",
+    "opts": {}
+  },
+  "360": {
+    "cn": "我到现在还跟它保持联系^【对话暂停，0.5】于是就试着问了您的信息",
+    "en": "He and I stayed in touch,^【对话暂停，0.5】so I asked him about you.",
+    "opts": {}
+  },
+  "361": {
+    "cn": "没想到它居然跟您就住在同一辆列车上！^【对话暂停，0.5】这也太巧了【对话暂停，0.4】，您说是吧！",
+    "en": "To my surprise【对话暂停，0.4】, he lived on the exact same train as you! 【对话暂停，0.4】Can you believe it? What a coincidence!",
+    "opts": {}
+  },
+  "362": {
+    "cn": "原来是这样……^【对话暂停，0.5】没想到帅气兔子还在兔子帮待过呀",
+    "en": "Oh【对话暂停，0.4】, okay...^【对话暂停，0.5】I didn't know Coolbit used to be part of the Rabbit Gang though.",
+    "opts": {}
+  },
+  "363": {
+    "cn": "话说【对话暂停，0.4】，不死火凤究竟是怎样的人？",
+    "en": "By the way, 【对话暂停，0.4】what kind of person is the Immortal Phoenix?",
+    "opts": {}
+  },
+  "364": {
+    "cn": "你问大姐头？^【对话暂停，0.5】【显示气泡表情，琪露诺，1，惊讶】她当然是幻想乡第一的大姐头！",
+    "en": "You mean our boss?^【对话暂停，0.5】【显示气泡表情，琪露诺，1，惊讶】She's obviously the number one boss in all of Gensokyo!",
+    "opts": {}
+  },
+  "365": {
+    "cn": "她身为兔子帮的老大^【对话暂停，0.5】不仅实力强大【对话暂停，0.4】，还非常讲义气",
+    "en": "As the leader of the Rabbit Gang,^【对话暂停，0.5】not only is she tough as nails, 【对话暂停，0.4】but she's very honorable.",
+    "opts": {}
+  },
+  "366": {
+    "cn": "大姐头从来不摆什么架子^【对话暂停，0.5】她是真心把大家视作自己的弟兄",
+    "en": "The things she says aren't just for show.^【对话暂停，0.5】She really does see everyone as her brothers and sisters.",
+    "opts": {}
+  },
+  "367": {
+    "cn": "哼【对话暂停，0.4】，不像那个永远亭里的古板公主^【对话暂停，0.5】整天就知道使唤我们【对话暂停，0.4】，傲慢得不行！",
+    "en": "Hmph, 【对话暂停，0.4】unlike that outdated princess in Eientei.^【对话暂停，0.5】She's so arrogant! 【对话暂停，0.4】All she ever does is boss us around!",
+    "opts": {}
+  },
+  "368": {
+    "cn": "只有大姐头才会在乎我的想法^【对话暂停，0.5】不然大家为什么加入兔子帮呢【对话暂停，0.4】，您说是吧！",
+    "en": "Boss is the only one who actually cares about what we think.^【对话暂停，0.5】We wouldn't be in the Rabbit Gang otherwise! 【对话暂停，0.4】Wouldn't you say?",
+    "opts": {}
+  },
+  "369": {
+    "cn": "你【对话暂停，0.4】、你这是在混淆视听！",
+    "en": "Th-【对话暂停，0.4】this is preposterous!",
+    "opts": {}
+  },
+  "370": {
+    "cn": "明明是你们整天无所事事【对话暂停，0.4】，不肯干活^【对话暂停，0.5】才导致大家的工作延误【对话暂停，0.4】，担子变重的！",
+    "en": "We wouldn't have so much on our plate if you people didn't sit around all day, ^【对话暂停，0.5】doing nothing, 【对话暂停，0.4】slowing down everyone else's work!",
+    "opts": {}
+  },
+  "371": {
+    "cn": "啊哈哈……^【对话暂停，0.5】咱大概了解了",
+    "en": "Ahaha...^【对话暂停，0.5】I think I get it.",
+    "opts": {}
+  },
+  "373": {
+    "cn": "勇者大人^【对话暂停，0.5】您准备好了吗？",
+    "en": "Are you ready to go,^【对话暂停，0.5】brave hero?",
+    "opts": {
+      "A": {
+        "cn": "咱准备好了",
+        "en": "730301"
+      },
+      "B": {
+        "cn": "【与判断，[任务状态，元素，109，大于，0]，[任务状态，元素，110，大于，0]】&&秘宝到底是什么？",
+        "en": ""
+      },
+      "C": {
+        "cn": "还没有",
+        "en": "730201"
+      }
+    }
+  },
+  "374": {
+    "cn": "那等您准备好^【对话暂停，0.5】再来找我吧",
+    "en": "Sure.^【对话暂停，0.5】Come talk to me again when you're ready.",
+    "opts": {}
+  },
+  "375": {
+    "cn": "在出发之前^【对话暂停，0.5】我有件事想跟您讨论一下",
+    "en": "Before we set out,^【对话暂停，0.5】there's something I'd like to discuss with you.",
+    "opts": {}
+  },
+  "376": {
+    "cn": "勇者大人【对话暂停，0.4】，您还记得……^【对话暂停，0.5】我曾拜托您寻找兔子的秘宝吗？",
+    "en": "Brave hero, 【对话暂停，0.4】do you recall how...^【对话暂停，0.5】I asked you to find the rabbits' secret treasure?",
+    "opts": {}
+  },
+  "377": {
+    "cn": "我希望您去竹林的时候^【对话暂停，0.5】能顺便将秘宝带回列车",
+    "en": "When you head back to the bamboo forest,^【对话暂停，0.5】I'd like you to also bring the treasure back onto the train.",
+    "opts": {}
+  },
+  "378": {
+    "cn": "咦【对话暂停，0.4】，为什么？^【对话暂停，0.5】秘宝不是已经在月之公主的保护之下了吗？",
+    "en": "Huh? 【对话暂停，0.4】Why?^【对话暂停，0.5】Isn't the secret treasure already under the Lunarian Princess's protection?",
+    "opts": {}
+  },
+  "379": {
+    "cn": "现在竹林局势动荡^【对话暂停，0.5】秘宝的安全得不到保障",
+    "en": "With how volatile the situation in the bamboo forest is,^【对话暂停，0.5】the safety of the secret treasure isn't guaranteed.",
+    "opts": {}
+  },
+  "380": {
+    "cn": "而且那本来就是兔子的东西^【对话暂停，0.5】还不如带回来我们自己看着~",
+    "en": "Besides【对话暂停，0.4】, it's always belonged to the rabbits.^【对话暂停，0.5】Rabbit treasure may as well be watched by rabbit eyes.",
+    "opts": {}
+  },
+  "381": {
+    "cn": "月之公主现在应该忙于应付兔子帮^【对话暂停，0.5】没必要再给她添麻烦啦",
+    "en": "The Lunarian Princess likely has her hands tied with the Rabbit Gang currently.^【对话暂停，0.5】No need to give her more work to do【对话暂停，0.4】, yup.",
+    "opts": {}
+  },
+  "382": {
+    "cn": "你去到竹林后^【对话暂停，0.5】找机会悄悄把秘宝带回来就好啦",
+    "en": "When you reach the bamboo forest,^【对话暂停，0.5】just find a chance to quietly nab the treasures.",
+    "opts": {}
+  },
+  "383": {
+    "cn": "这件事对于神勇无敌的您来说^【对话暂停，0.5】肯定不是什么难事吧",
+    "en": "I'm sure you could easily manage it,^【对话暂停，0.5】knowing how brave and powerful you are.",
+    "opts": {}
+  },
+  "384": {
+    "cn": "那么【对话暂停，0.4】，就请您即刻出发吧~",
+    "en": "You should set out right now. 【对话暂停，0.4】Don't delay【对话暂停，0.4】, 'kay?",
+    "opts": {}
+  },
+  "385": {
+    "cn": "那个【对话暂停，0.4】，列车长……",
+    "en": "Err, 【对话暂停，0.4】conductor...",
+    "opts": {}
+  },
+  "386": {
+    "cn": "怎么了【对话暂停，0.4】，勇者大人？",
+    "en": "Yes, 【对话暂停，0.4】brave hero?",
+    "opts": {}
+  },
+  "387": {
+    "cn": "不瞒你说……^【对话暂停，0.5】咱其实一直有个疑问",
+    "en": "I'm gonna be honest...^【对话暂停，0.5】there's a question that's been bugging me.",
+    "opts": {}
+  },
+  "388": {
+    "cn": "才不是这么回事！！",
+    "en": "That's not true!!",
+    "opts": {}
+  },
+  "389": {
+    "cn": "咦？【对话暂停，0.4】怎么了？",
+    "en": "Huh? 【对话暂停，0.4】What?",
+    "opts": {}
+  },
+  "390": {
+    "cn": "公主大人……^【对话暂停，0.5】才不是和梦魇巫女一伙的呢！！",
+    "en": "The princess...^【对话暂停，0.5】would never be in cahoots with the Nightmare Miko!!",
+    "opts": {}
+  },
+  "391": {
+    "cn": "我早就通过兔子情报网^【对话暂停，0.5】将竹林的情况调查清楚",
+    "en": "I've already looked into everything regarding the bamboo forest^【对话暂停，0.5】through the rabbit intelligence network.",
+    "opts": {}
+  },
+  "392": {
+    "cn": "梦魇巫女入侵竹林的时候^【对话暂停，0.5】月之公主已经向梦魇巫女俯首称臣了",
+    "en": "When the Nightmare Miko invaded the bamboo forest,^【对话暂停，0.5】the Lunarian Princess had already bowed her head and surrendered to her.",
+    "opts": {}
+  },
+  "393": {
+    "cn": "不对【对话暂停，0.4】，公主大人亲口告诉过我们！",
+    "en": "No, 【对话暂停，0.4】the princess told us herself!",
+    "opts": {}
+  },
+  "394": {
+    "cn": "她是为了不让竹林陷入战火^【对话暂停，0.5】才不得已向梦魇巫女低头的！",
+    "en": "That was to prevent war from breaking out in the bamboo forest!^【对话暂停，0.5】She had no choice but to bow down to the Nightmare Miko!",
+    "opts": {}
+  },
+  "395": {
+    "cn": "你【对话暂停，0.4】、你说什么？",
+    "en": "Wh-【对话暂停，0.4】what did you say?!",
+    "opts": {}
+  },
+  "396": {
+    "cn": "公主大人其实是想拖延时间^【对话暂停，0.5】为未来反击梦魇巫女【对话暂停，0.4】，减少竹林损失做准备！",
+    "en": "The princess is trying to buy herself time【对话暂停，0.4】, so that【对话暂停，0.4】, in the future,^【对话暂停，0.5】she can defeat the Nightmare Miko one decisive blow【对话暂停，0.4】, minimizing any losses!",
+    "opts": {}
+  },
+  "397": {
+    "cn": "她让大家日夜不停的做年糕^【对话暂停，0.5】只是为了筹集资金加强竹林的防卫！",
+    "en": "She has everyone making rice cakes nonstop^【对话暂停，0.5】because that's how she's raising funds for the counterattack!",
+    "opts": {}
+  },
+  "398": {
+    "cn": "可是【对话暂停，0.4】，那个不死火凤……^【对话暂停，0.5】却完全没法理解月之公主大人的计划！",
+    "en": "But... 【对话暂停，0.4】the Immortal Phoenix...^【对话暂停，0.5】completely failed to understand the princess's plans!",
+    "opts": {}
+  },
+  "399": {
+    "cn": "不仅组建兔子帮【对话暂停，0.4】，破坏竹林秩序^【对话暂停，0.5】还打破了竹林维持数百年的和平！",
+    "en": "Not only did she form the Rabbit Gang and spread chaos around the bamboo forest,^【对话暂停，0.5】she even broke the peace that we had for hundreds of years!",
+    "opts": {}
+  },
+  "400": {
+    "cn": "你放屁！^【对话暂停，0.5】要我说【对话暂停，0.4】…【对话暂停，0.4】…【对话暂停，0.4】这都怪月之公主才对！",
+    "en": "That's bull!【对话暂停，0.4】 If you ask me...^【对话暂停，0.5】it's all the Lunarian Princess's fault!",
+    "opts": {}
+  },
+  "401": {
+    "cn": "她作为蓬莱人不需要休息^【对话暂停，0.5】但我们需要啊【对话暂停，0.4】，她怎么就不能理解这点？！",
+    "en": "As an immortal【对话暂停，0.4】, she doesn't need to rest,^【对话暂停，0.5】but we do! 【对话暂停，0.4】Is that so hard to understand for her?!",
+    "opts": {}
+  },
+  "402": {
+    "cn": "不仅压榨我们^【对话暂停，0.5】让我们不停地干活",
+    "en": "Not only does she keep pressuring us,^【对话暂停，0.5】forcing us to work day and night nonstop...",
+    "opts": {}
+  },
+  "403": {
+    "cn": "还占着那些强大的秘宝不用^【对话暂停，0.5】任由梦魇巫女掌控我们的竹林！",
+    "en": "She's also sitting on her powerful treasures【对话暂停，0.4】, collecting dust,^【对话暂停，0.5】letting the Nightmare Miko do as she pleases with our bamboo forest!",
+    "opts": {}
+  },
+  "404": {
+    "cn": "大姐头才真的在乎竹林【对话暂停，0.4】、在乎大家^【对话暂停，0.5】那个家里蹲公主才不是我们的老大！",
+    "en": "The boss is the only who truly cares about the bamboo forest, ^【对话暂停，0.5】who cares about everyone in it!【对话暂停，0.5】That shut-in princess is no leader of ours!",
+    "opts": {}
+  },
+  "405": {
+    "cn": "你【对话暂停，0.4】、你【对话暂停，0.4】、你不许污蔑公主大人！^【对话暂停，0.5】再【对话暂停，0.4】、再说【对话暂停，0.4】…【对话暂停，0.4】…【对话暂停，0.4】【显示气泡表情，围巾兔子对话，1，待机哭哭】我跟你急了！",
+    "en": "Y-【对话暂停，0.4】y-【对话暂停，0.4】you...【对话暂停，0.4】 I won't hear another word of your slander against our princess!^【对话暂停，0.5】O-【对话暂停，0.4】or else...【对话暂停，0.4】【显示气泡表情，围巾兔子对话，1，待机哭哭】 I'll show you!",
+    "opts": {}
+  },
+  "406": {
+    "cn": "停停停停停！^【对话暂停，0.5】你们别吵啦！",
+    "en": "Okay, okay, stoooop!^【对话暂停，0.5】No more arguing!",
+    "opts": {}
+  },
+  "407": {
+    "cn": "呃【对话暂停，0.4】，咱这下终于搞清楚了",
+    "en": "Err, 【对话暂停，0.4】I think I finally have the full picture now.",
+    "opts": {}
+  },
+  "408": {
+    "cn": "如果咱没理解错^【对话暂停，0.5】你们也没骗咱的话……",
+    "en": "So, if my understanding is correct,^【对话暂停，0.5】and you two aren't lying to me...",
+    "opts": {}
+  },
+  "409": {
+    "cn": "月之公主和不死火凤^【对话暂停，0.5】她们俩的立场不都是一样的吗？",
+    "en": "The Lunarian Princess and the Immortal Phoenix...^【对话暂停，0.5】are on the same page, aren't they?",
+    "opts": {}
+  },
+  "410": {
+    "cn": "虽然她们性格不同【对话暂停，0.4】、做法不同^【对话暂停，0.5】导致她们最终打了起来",
+    "en": "They have different personalities and methods,^【对话暂停，0.5】which caused them to be at odds with each other.",
+    "opts": {}
+  },
+  "411": {
+    "cn": "但在咱看来【对话暂停，0.4】，只要立场相同^【对话暂停，0.5】就没什么事情是不能商量的",
+    "en": "But the way I see it, 【对话暂停，0.4】if their goals are the same,^【对话暂停，0.5】can't they just sit down and talk it out?",
+    "opts": {}
+  },
+  "412": {
+    "cn": "而且【对话暂停，0.4】，按你之前说的故事^【对话暂停，0.5】她们的关系本就分分合合",
+    "en": "Also, 【对话暂停，0.4】according to the story you told me,^【对话暂停，0.5】their relationship has always been that of friends and rivals.",
+    "opts": {}
+  },
+  "413": {
+    "cn": "如果实在谈不妥【对话暂停，0.4】，哪怕先打一架^【对话暂停，0.5】等气消了再谈也可以呀！",
+    "en": "And【对话暂停，0.4】, if talking doesn't work out, 【对话暂停，0.4】just fight,^【对话暂停，0.5】and THEN talk once all the steam has been let out!",
+    "opts": {}
+  },
+  "414": {
+    "cn": "…【对话暂停，0.4】…【对话暂停，0.6】…",
+    "en": ".【对话暂停，0.35】.【对话暂停，0.35】.【对话暂停，0.35】.【对话暂停，0.35】.【对话暂停，0.35】.",
+    "opts": {}
+  },
+  "415": {
+    "cn": "…【对话暂停，0.4】…【对话暂停，0.6】…【对话暂停，0.8】…^【对话暂停，1】您说得对",
+    "en": ".【对话暂停，0.35】.【对话暂停，0.35】.【对话暂停，0.35】.【对话暂停，0.35】.^【对话暂停，0.7】You may be right.",
+    "opts": {}
+  },
+  "416": {
+    "cn": "我们虽然经常吵嘴^【对话暂停，0.5】但终究还是一家人",
+    "en": "Despite all the bickering we do,^【对话暂停，0.5】we're still family when all is said and done.",
+    "opts": {}
+  },
+  "417": {
+    "cn": "就像兔子帮和永远亭【对话暂停，0.4】，哪怕意见再不合^【对话暂停，0.5】也不想闹成现在这样",
+    "en": "Both the Rabbit Gang and Eientei, 【对话暂停，0.4】despite how differently we may see things,^【对话暂停，0.5】would rather it not come to what it's come to now.",
+    "opts": {}
+  },
+  "418": {
+    "cn": "对不起^【对话暂停，0.5】我们刚才太激动了……",
+    "en": "Sorry.^【对话暂停，0.5】My emotions got the better of me...",
+    "opts": {}
+  },
+  "419": {
+    "cn": "冰之勇者【对话暂停，0.4】，拜托您……^【对话暂停，0.5】劝劝月之公主大人和不死火凤吧！",
+    "en": "I beg of you, 【对话暂停，0.4】Hero of Ice... ^【对话暂停，0.5】talk to the Lunarian Princess and the Immortal Phoenix!",
+    "opts": {}
+  },
+  "420": {
+    "cn": "请您让她们和好吧^【对话暂停，0.5】不要再继续打下去了！",
+    "en": "Ask them to reconcile!^【对话暂停，0.5】Stop the fighting!",
+    "opts": {}
+  },
+  "421": {
+    "cn": "所以咱的委托变成了劝架^【对话暂停，0.5】没错吧？",
+    "en": "So now I'm going as a mediator,^【对话暂停，0.5】is that right?",
+    "opts": {}
+  },
+  "422": {
+    "cn": "没问题【对话暂停，0.4】，咱可是最强的劝架大师琪露诺！^【对话暂停，0.5】这件事就放心交给咱吧！",
+    "en": "Sure thing! 【对话暂停，0.4】I'm not Cirno, the strongest negotiator, for nothing!【对话暂停，0.4】You can just leave it to me!",
+    "opts": {}
+  },
+  "423": {
+    "cn": "列车长！",
+    "en": "Conductor!",
+    "opts": {}
+  },
+  "424": {
+    "cn": "早就准备好了^【对话暂停，0.5】就等您发话啦~",
+    "en": "Yup【对话暂停，0.4】, I had everything ready to go for a while.^【对话暂停，0.5】Just waiting for my cue.",
+    "opts": {}
+  },
+  "425": {
+    "cn": "好！【对话暂停，0.4】那咱们出发吧！",
+    "en": "Okay! 【对话暂停，0.4】Then let's go!",
+    "opts": {}
+  },
+  "426": {
+    "cn": "勇者大人^【对话暂停，0.5】您准备好了吗？",
+    "en": "Are you ready to go,^【对话暂停，0.5】brave hero?",
+    "opts": {
+      "A": {
+        "cn": "咱准备好了",
+        "en": ""
+      },
+      "B": {
+        "cn": "【与判断，[任务状态，元素，109，大于，0]，[任务状态，元素，110，大于，0]】&&秘宝到底是什么？",
+        "en": ""
+      }
+    }
+  },
+  "428": {
+    "cn": "（咱回来后跟列车长讲了）^【对话暂停，0.5】（咱在竹林中遇到的事情）",
+    "en": "(Well, I'm back on the train now.) ^【对话暂停，0.5】(I already told the conductor everything that happened in the bamboo forest.)",
+    "opts": {}
+  },
+  "429": {
+    "cn": "（她让咱不要轻信别人的话）^【对话暂停，0.5】（最好先观望一下再做决定）",
+    "en": "(She told me not to take other's words at face value.)^【对话暂停，0.5】(That I ought to see what happens first, 【对话暂停，0.4】before I commit.)",
+    "opts": {}
+  },
+  "430": {
+    "cn": "（唔【对话暂停，0.4】，她说的确实有道理）^【对话暂停，0.5】（不过咱有几点没搞明白）",
+    "en": "(Hmm, 【对话暂停，0.4】I guess that does make sense.)^【对话暂停，0.5】(I do have a few questions【对话暂停，0.4】, though.)",
+    "opts": {}
+  },
+  "431": {
+    "cn": "（咱说竹林中出现兔子的时候）^【对话暂停，0.5】（列车长为啥没有感到奇怪？）",
+    "en": "(Like when I said rabbits were in the bamboo forest.)^【对话暂停，0.5】(Why didn't the conductor find that strange at all?)",
+    "opts": {}
+  },
+  "432": {
+    "cn": "（如果咱当时追了另外一只兔子）^【对话暂停，0.5】（又会发生些什么呢？）",
+    "en": "(What if I'd chased after the other rabbit back then?)^【对话暂停，0.5】(What would have happened?)",
+    "opts": {}
+  },
+  "433": {
+    "cn": "…【对话暂停，0.35】…【对话暂停，0.45】…【对话暂停，0.55】…【对话暂停，0.65】…^【对话暂停，0.8】【显示气泡表情，琪露诺，1，人麻了】想不明白",
+    "en": ".【对话暂停，0.3】.【对话暂停，0.3】.【对话暂停，0.3】.【对话暂停，0.3】.【对话暂停，0.3】.^【对话暂停，0.6】【显示气泡表情，琪露诺，1，人麻了】I don't get it.",
+    "opts": {}
+  },
+  "434": {
+    "cn": "呃【对话暂停，0.4】，思考可不是咱的强项^【对话暂停，0.5】还不如先玩玩三天前刚买的新游戏呢",
+    "en": "I never was good at thinking...^【对话暂停，0.5】My time would be better spent on the new video game I bought three days ago.",
+    "opts": {}
+  },
+  "435": {
+    "cn": "（咱回来后跟列车长讲了）^【对话暂停，0.5】（咱在竹林中遇到的事情）",
+    "en": "(Well, I'm back on the train now.)^【对话暂停，0.5】(I already told the conductor everything that happened in the bamboo forest.)",
+    "opts": {}
+  },
+  "436": {
+    "cn": "（永远亭的月之公主似乎很真诚）^【对话暂停，0.5】（最后还让咱替她向列车长问好）",
+    "en": "(The Lunarian Princess of Eientei seemed to be telling the truth.)^【对话暂停，0.5】(She even asked me to say hello to the train for her.)",
+    "opts": {}
+  },
+  "437": {
+    "cn": "（可为啥【对话暂停，0.4】，列车长听完后会露出慌张的神色）^【对话暂停，0.5】（难道她们之前认识的吗？）",
+    "en": "(But why is it that... 【对话暂停，0.4】the conductor seemed flustered after I was done?)^【对话暂停，0.5】(Could it be that they'd known each other from before?)",
+    "opts": {}
+  },
+  "438": {
+    "cn": "（如果咱当时追了另外一只兔子）^【对话暂停，0.5】（又会发生些什么呢？）",
+    "en": "(What if I'd chased after the other rabbit back then?)^【对话暂停，0.5】(What would have happened?)",
+    "opts": {}
+  },
+  "439": {
+    "cn": "…【对话暂停，0.35】…【对话暂停，0.45】…【对话暂停，0.55】…【对话暂停，0.65】…^【对话暂停，0.8】【显示气泡表情，琪露诺，1，人麻了】想不明白",
+    "en": ".【对话暂停，0.3】.【对话暂停，0.3】.【对话暂停，0.3】.【对话暂停，0.3】.【对话暂停，0.3】.^【对话暂停，0.6】【显示气泡表情，琪露诺，1，人麻了】I don't get it.",
+    "opts": {}
+  },
+  "440": {
+    "cn": "呃【对话暂停，0.4】，思考可不是咱的强项^【对话暂停，0.5】还不如先玩玩三天前刚买的新游戏呢",
+    "en": "I never was good at thinking...^【对话暂停，0.5】My time would be better spent on the new video game I bought three days ago.",
+    "opts": {}
+  },
+  "442": {
+    "cn": "呃【对话暂停，0.4】，自从那两人和解后^【对话暂停，0.5】已经过去了多久呢",
+    "en": "Ack, 【对话暂停，0.4】it's been some time^since those two made up.",
+    "opts": {}
+  },
+  "443": {
+    "cn": "咱虽然答应了她们^【对话暂停，0.5】只要有需要咱就会去帮忙",
+    "en": "I did promise them that^I'd help them whenever they called.",
+    "opts": {}
+  },
+  "444": {
+    "cn": "但是捣年糕这种小事^【对话暂停，0.5】就没必要拜托我了吧……",
+    "en": "But like, do they really have to ask me^to help with something as trivial as pounding rice cakes...？",
+    "opts": {}
+  },
+  "445": {
+    "cn": "不过月之公主也请我吃了烤年糕^【对话暂停，0.5】味道还不错就是了",
+    "en": "Well【对话暂停，0.4】, they did treat me to roasted rice cakes,^【对话暂停，0.5】and those were pretty yummy.",
+    "opts": {}
+  },
+  "446": {
+    "cn": "唉【对话暂停，0.4】，就当是去力量修行好了^【对话暂停，0.5】…【对话暂停，0.4】…【对话暂停，0.6】【显示气泡表情，琪露诺，1，惊讶】咦？",
+    "en": "Eh, 【对话暂停，0.4】I guess it was a pretty good workout【对话暂停，0.3】.【对话暂停，0.3】.【对话暂停，0.3】.【对话暂停，0.6】【显示气泡表情，琪露诺，1，惊讶】 Huh?",
+    "opts": {}
+  },
+  "447": {
+    "cn": "休息室里传来了特别的歌声^【对话暂停，0.5】难道【对话暂停，0.4】…【对话暂停，0.4】…【对话暂停，0.6】是『那个人』来了？",
+    "en": "There's a certain voice coming from the lounge【对话暂停，0.3】.【对话暂停，0.3】.【对话暂停，0.3】.^【对话暂停，0.6】Is \"she\" back on the train again?",
+    "opts": {}
+  },
+  "448": {
+    "cn": "哟【对话暂停，0.4】，冰之勇者^【对话暂停，0.5】几天没见了",
+    "en": "Sup, 【对话暂停，0.4】Hero of ice.^【对话暂停，0.5】It's been a few days.",
+    "opts": {}
+  },
+  "449": {
+    "cn": "咱听这歌声就知道是你",
+    "en": "I knew it was you the moment I heard that voice.",
+    "opts": {}
+  },
+  "450": {
+    "cn": "我最近经常往竹林外面跑^【对话暂停，0.5】收集梦魇巫女的行动情报",
+    "en": "I've been going all over the place lately,^【对话暂停，0.5】gathering information on the Nightmare Miko from beyond the bamboo forest.",
+    "opts": {}
+  },
+  "451": {
+    "cn": "今天正巧路过这里^【对话暂停，0.5】所以就顺路来看看你和小帅",
+    "en": "I passed the train today,^【对话暂停，0.5】so I thought I'd come see you and Coolbit.",
+    "opts": {}
+  },
+  "452": {
+    "cn": "谁让小帅的录音设备这么好^【对话暂停，0.5】一时心血来潮就上来唱唱啦",
+    "en": "I tell you【对话暂停，0.4】, his audio equipment is top notch.^【对话暂停，0.5】One thing lead to another and so I decided to sing for a while.",
+    "opts": {}
+  },
+  "453": {
+    "cn": "几天前你来的时候也是这么说^【对话暂停，0.5】你其实是想来唱歌吧",
+    "en": "That's what you said last time.^【对话暂停，0.5】You're just here because you want to sing【对话暂停，0.4】, aren't you?",
+    "opts": {}
+  },
+  "454": {
+    "cn": "哈哈【对话暂停，0.4】，被你看出来啦？",
+    "en": "Haha, 【对话暂停，0.4】so you realized.",
+    "opts": {}
+  },
+  "455": {
+    "cn": "唉【对话暂停，0.4】，只要你别像几天前那样^【对话暂停，0.5】唱嗨了就把音响踩爆了就行……",
+    "en": "Eeeugh, 【对话暂停，0.4】just don't do what you did a few days ago,^【对话暂停，0.5】stomping the speaker into pieces...",
+    "opts": {}
+  },
+  "456": {
+    "cn": "我这次尽量克制点^【对话暂停，0.5】你大可放心啦！",
+    "en": "Oh【对话暂停，0.4】, don't worry!^【对话暂停，0.5】I'll try to keep it under control this time【对话暂停，0.4】, haha.",
+    "opts": {}
+  },
+  "457": {
+    "cn": "自从我开始往竹林外面跑^【对话暂停，0.5】就没时间跟兔子们一块唱歌了",
+    "en": "Ever since I started going beyond the bamboo forest, 【对话暂停，0.4】I haven't had the time to sing with the rabbits.",
+    "opts": {}
+  },
+  "458": {
+    "cn": "今天久违地能放开了唱^【对话暂停，0.5】果然就是爽啊！",
+    "en": "I finally get to sing all I want today.^【对话暂停，0.5】Man【对话暂停，0.4】, this rocks!",
+    "opts": {}
+  },
+  "459": {
+    "cn": "哟【对话暂停，0.4】，冰之勇者^【对话暂停，0.5】我又来看你们啦",
+    "en": "Sup, 【对话暂停，0.4】Hero of Ice.^【对话暂停，0.5】Back to see how you all are doing.",
+    "opts": {}
+  },
+  "460": {
+    "cn": "这次我自己带了音响^【对话暂停，0.5】不用担心再搞坏小帅的设备啦",
+    "en": "I brought my own speaker this time,^【对话暂停，0.5】so no need to worry about Coolbit's being wrecked again.",
+    "opts": {}
+  },
+  "461": {
+    "cn": "自从我开始往竹林外面跑^【对话暂停，0.5】就没时间跟兔子们一块唱歌了",
+    "en": "Ever since I started going beyond the bamboo forest,^【对话暂停，0.5】I haven't had the time to sing with the rabbits.",
+    "opts": {}
+  },
+  "462": {
+    "cn": "今天久违地放开了唱^【对话暂停，0.5】果然就是爽啊哈哈！",
+    "en": "Nothing like singing out your soul after a long day of work.^【对话暂停，0.5】This place rules【对话暂停，0.4】, haha!",
+    "opts": {}
+  }
+}
