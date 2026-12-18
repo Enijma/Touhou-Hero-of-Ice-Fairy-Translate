@@ -24,25 +24,23 @@ Translation_Toolkit/Inspector/obj/
 Translation_Toolkit/verify_*.png
 *.pyc
 
-# Исходники перевода: Excel, Markdown, субтитры и переведённые PNG
+# Исходники перевода: Excel, незавершённые редакторы, субтитры и непереведённые изображения
 !Translation_Work/
 !Translation_Work/**
 
-# Игнорируем тяжёлые бэкапы, извлечённые видео, архивы и оригиналы из игры
+# Игнорируем тяжёлые бэкапы, извлечённые видео, архивы, оригиналы из игры и то, что уже переведено
 Translation_Work/backup/
 Translation_Work/extracted_videos/
 Translation_Work/edit/*.mp4
 Translation_Work/edit/*.rar
 Translation_Work/edit/Touhou Hero of Ice FairyРусификаторV2.rar/
-Translation_Work/*/CN_Оригинал/
-Translation_Work/05_Обучающие_карточки_PNG/EN/
-Translation_Work/06_Схемы_интерфейсов_PNG/EN/
-Translation_Work/07_Окна_механик_DLC_PNG/EN/
-Translation_Work/08_Обучающие_карточки_Ракета_PNG/EN/
-Translation_Work/09_Остальные_картинки_PNG/EN/
-Translation_Work/11_Главное_меню_и_настройки_PNG/EN/
-Translation_Work/10_Концовки_DLC2_PNG/*/CG_Иллюстрации/
-Translation_Work/10_Концовки_DLC2_PNG/*/CN_Оригинал/
+Translation_Work/edit/done/
+Translation_Work/05_Обучающие_карточки_PNG/
+Translation_Work/06_Схемы_интерфейсов_PNG/
+Translation_Work/07_Окна_механик_DLC_PNG/
+Translation_Work/08_Обучающие_карточки_Ракета_PNG/
+Translation_Work/09_Остальные_картинки_PNG/
+Translation_Work/10_Концовки_DLC2_PNG/
 
 # Временные файлы
 ~$*
